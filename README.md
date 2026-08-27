@@ -12,5 +12,4 @@ The project focuses on:
 
 Google Ads API integration is intended to support keyword research and historical search metric analysis for our own ecommerce advertising and product research workflows.
 
-This repository contains project information only. The production application and private credentials are not publicly hosted here.# source-studio
-Internal ecommerce product research and catalog optimization project.
+This repository contains project information only. The production application and private credentials are not publicly hosted here.
